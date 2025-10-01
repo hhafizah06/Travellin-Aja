@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Open Travel — Home</title>
+
+  <!-- Basic styling (pink theme) -->
+  <style>
+    :root{
+      --pink-1:#ff69b4;
+      --pink-2:#ffb6c1;
+      --accent:#d63384;
+      --bg:#fff0f5;
+      --card:#fff;
+      --muted:#666;
+      --maxw:1000px;
+    }
+    *{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial}
+    body{margin:0;background:var(--bg);color:#111;display:flex;justify-content:center;padding:24px}
+    .wrap{width:100%;max-width:var(--maxw)}
+    /* Header / Hero */
+    header.hero{
+      background:linear-gradient(135deg,var(--pink-1),#ff85c0);
+      color:white;
+      border-radius:14px;
+      padding:36px 28px;
+      display:flex;
+      gap:24px;
+      align-items:center;
+      box-shadow:0 10px 30px rgba(214,33,132,0.15);
+    }
+    header .hero-left{flex:1}
+    header h1{margin:0;font-size:28px;letter-spacing:0.2px}
+    header p.lead{margin:8px 0 0;opacity:0.95}
+    header .hero-cta{margin-top:16px}
+    .btn{
+      background:var(--accent);
+      color:white;
+      padding:10px 16px;
+      border-radius:10px;
+      text-decoration:none;
+      display:inline-block;
+      font-weight:600;
+      box-shadow:0 6px 18px rgba(214,33,132,0.18);
+    }
+    .btn.ghost{background:transparent;border:2px solid rgba(255,255,255,0.18);}
+
+    header .hero-right{width:280px;flex:0 0 280px}
+    .hero-card{
+      background:rgba(255,255,255,0.12);
+      border-radius:12px;padding:12px;text-align:center;
+      backdrop-filter:blur(4px);
+    }
+    .hero-card h4{margin:6px 0;font-size:16px}
+    .stats{display:flex;gap:8px;justify-content:center;margin-top:8px}
+    .stat{font-size:13px;color:white;opacity:0.95;background:rgba(255,255,255,0.08);padding:8px;border-radius:8px;width:80px}
+
+    /* About + features */
+    .section{margin-top:24px}
+    .card{
+      background:var(--card);
+      border-radius:12px;padding:18px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.06);
+    }
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .feature{display:flex;gap:12px;align-items:flex-start}
+    .feature .icon{width:48px;height:48px;border-radius:10px;background:var(--pink-2);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+    .feature h3{margin:0;font-size:16px;color:var(--accent)}
+    .feature p{margin:6px 0 0;color:var(--muted);font-size:14px}
+
+    /* Destinasi preview */
+    .cards{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}
+    .dest{
+      width:calc(33.333% - 9.3px);
+      min-width:200px;
+      background:var(--card);
+      border-radius:10px;overflow:hidden;
+      box-shadow:0 8px 18px rgba(0,0,0,0.06);
+    }
+    .dest img{width:100%;height:130px;object-fit:cover;display:block}
+    .dest .meta{padding:12px}
+    .dest h4{margin:0;color:var(--accent);font-size:16px}
+    .dest p{margin:8px 0 0;color:var(--muted);font-size:14px}
+    .dest .price{margin-top:10px;font-weight:700;color:#c2185b}
+
+    /* Contact / footer */
+    footer{margin-top:22px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* Responsive */
+    @media (max-width:900px){
+      header.hero{flex-direction:column;align-items:flex-start}
+      header .hero-right{width:100%;flex:auto}
+      .grid{grid-template-columns:1fr}
+      .dest{width:calc(50% - 7px)}
+    }
+    @media (max-width:520px){
+      .dest{width:100%}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <!-- HERO -->
+    <header class="hero">
+      <div class="hero-left">
+        <h1>Open Travel — Bikin Liburanmu Jadi Gampang</h1>
+        <p class="lead">Kami menyajikan paket-paket wisata populer di Indonesia (Bali, Bromo, Raja Ampat, Labuan Bajo, Pulau Komodo) dengan proses booking yang cepat — langsung lewat WhatsApp.</p>
+
+        <div class="hero-cta">
+          <a class="btn" id="cta-book" href="https://hhafizah06.github.io/Open-Travel-Website/" target="_blank" rel="noopener">Booking Sekarang</a>
+          <a class="btn ghost" href="#about" style="margin-left:10px">Pelajari Lebih Lanjut</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-card">
+          <h4>Kenapa pilih Open Travel?</h4>
+          <div class="stats" role="list">
+            <div class="stat" role="listitem">Cepat</div>
+            <div class="stat" role="listitem">Terpercaya</div>
+            <div class="stat" role="listitem">Harga Pas</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="card">
+        <h2 style="margin-top:0;color:var(--accent)">Tentang Open Travel</h2>
+        <div class="grid" style="align-items:center">
+          <div>
+            <p style="color:var(--muted);line-height:1.6">
+              Open Travel adalah penyedia paket wisata yang fokus pada pengalaman perjalanan yang mudah dan terjangkau.
+              Kami membantu wisatawan menemukan paket yang sesuai — dari petualangan di Pulau Komodo dan Raja Ampat hingga santai di Bali dan sunrise Bromo.
+              Proses pemesanan dibuat sederhana: pilih paket, isi data singkat, lalu kirim pesan booking langsung ke WhatsApp admin.
+            </p>
+
+            <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+              <div class="feature" style="padding:0">
+                <div class="icon">A</div>
+                <div><h3>Admin Ramah</h3><p>Respon cepat & bantu atur kebutuhan trip.</p></div>
+              </div>
+
+              <div class="feature" style="padding:0">
+                <div class="icon">P</div>
+                <div><h3>Paket Terjangkau</h3><p>Biasanya sudah termasuk transport lokal & guide (cek detail paket).</p></div>
+              </div>
+
+              <div class="feature" style="padding:0">
+                <div class="icon">S</div>
+                <div><h3>Simple Booking</h3><p>Tanpa akun, tanpa checkout rumit — langsung WA.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <div style="text-align:center">
+            <!-- ilustrasi kecil -->
+            <svg width="180" height="160" viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="0" y="0" width="200" height="160" rx="12" fill="#fff5fb"/>
+              <circle cx="60" cy="70" r="28" fill="#ffb6c1"/>
+              <rect x="100" y="36" width="72" height="84" rx="8" fill="#ffdfee"/>
+              <path d="M30 130 L170 130" stroke="#ff69b4" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESTINATIONS PREVIEW -->
+    <section class="section">
+      <div class="card">
+        <h2 style="margin-top:0;color:var(--accent)">Destinasi Pilihan</h2>
+        <div class="cards" aria-live="polite">
+          <!-- Gunakan gambar dari folder "images/" -->
+          <div class="dest">
+            <img src="images/rajaampat.jpg" alt="Raja Ampat">
+            <div class="meta">
+              <h4>Raja Ampat</h4>
+              <p>Eksplorasi bawah laut terbaik di Indonesia.</p>
+              <div class="price">Mulai Rp7.500.000</div>
+            </div>
+          </div>
+
+          <div class="dest">
+            <img src="images/labuanbajo.jpg" alt="Labuan Bajo">
+            <div class="meta">
+              <h4>Labuan Bajo</h4>
+              <p>Pintu menuju Pulau Komodo & sunsets kece.</p>
+              <div class="price">Mulai Rp4.500.000</div>
+            </div>
+          </div>
+
+          <div class="dest">
+            <img src="images/pulaukomodo.jpg" alt="Pulau Komodo">
+            <div class="meta">
+              <h4>Pulau Komodo</h4>
+              <p>Berjumpa komodo & trekking unik.</p>
+              <div class="price">Mulai Rp3.800.000</div>
+            </div>
+          </div>
+
+          <div class="dest">
+            <img src="images/bali.jpg" alt="Bali">
+            <div class="meta">
+              <h4>Bali</h4>
+              <p>Pantai, budaya, dan kuliner yang kaya.</p>
+              <div class="price">Mulai Rp2.500.000</div>
+            </div>
+          </div>
+
+          <div class="dest">
+            <img src="images/bromo.jpg" alt="Bromo">
+            <div class="meta">
+              <h4>Bromo</h4>
+              <p>Sunrise ikonik & lautan pasir.</p>
+              <div class="price">Mulai Rp1.200.000</div>
+            </div>
+          </div>
+        </div>
+
+        <p style="margin-top:14px;text-align:center;color:var(--muted)">
+          Untuk booking & detail paket lengkap, klik tombol <strong>Booking Sekarang</strong>.
+        </p>
+
+        <div style="text-align:center;margin-top:10px">
+          <a class="btn" href="https://hhafizah06.github.io/Open-Travel-Website/" target="_blank" rel="noopener">Booking Sekarang</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section">
+      <div class="card">
+        <h2 style="margin-top:0;color:var(--accent)">Hubungi Kami</h2>
+        <p style="color:var(--muted)">Butuh bantuan? Chat kami di WhatsApp: <a href="https://wa.me/62895369874943" target="_blank" rel="noopener">+62 895-3698-74943</a></p>
+        <p style="color:var(--muted)">Atau buka halaman booking untuk melakukan pemesanan.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 Open Travel — Website resmi | Dibuat oleh tim Open Travel</p>
+    </footer>
+  </div>
+
+  <script>
+    const bookingUrl = "https://hhafizah06.github.io/Open-Travel-Website/";
+    document.getElementById('cta-book').href = bookingUrl;
+  </script>
+</body>
+</html>
+
+

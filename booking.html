@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open Travel Booking</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🌸 Open Travel Booking 🌸</h1>
+    <p>Pilih destinasi impianmu dan booking sekarang juga!</p>
+  </header>
+
+  <section class="paket">
+    <h2>Destinasi Populer</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Raja Ampat</h3>
+        <p>Start from Rp7.500.000</p>
+        <button onclick="bookNow('Raja Ampat')">Booking</button>
+      </div>
+      <div class="card">
+        <h3>Labuan Bajo</h3>
+        <p>Start from Rp4.500.000</p>
+        <button onclick="bookNow('Labuan Bajo')">Booking</button>
+      </div>
+      <div class="card">
+        <h3>Pulau Komodo</h3>
+        <p>Start from Rp3.800.000</p>
+        <button onclick="bookNow('Pulau Komodo')">Booking</button>
+      </div>
+      <div class="card">
+        <h3>Bali</h3>
+        <p>Start from Rp2.500.000</p>
+        <button onclick="bookNow('Bali')">Booking</button>
+      </div>
+      <div class="card">
+        <h3>Bromo</h3>
+        <p>Start from Rp1.200.000</p>
+        <button onclick="bookNow('Bromo')">Booking</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="form-section">
+    <h2>Form Booking</h2>
+    <form id="bookingForm">
+      <label>Nama Lengkap:</label>
+      <input type="text" id="nama" required>
+
+      <label>Nomor WhatsApp:</label>
+      <input type="text" id="whatsapp" placeholder="08xxxxxxxxxx" required>
+
+      <label>Paket Pilihan:</label>
+      <input type="text" id="paket" readonly required>
+
+      <label>Jumlah Orang:</label>
+      <input type="number" id="jumlah" min="1" required>
+
+      <button type="submit">Kirim Booking via WhatsApp</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Open Travel | Hubungi kami untuk info lebih lanjut 🌸</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
